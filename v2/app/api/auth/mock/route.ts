@@ -5,7 +5,7 @@ import type {
   VillageTokenResponse,
 } from "@/lib/services/village-api";
 
-const VILLAGE_API_URL = process.env.VILLAGE_API_URL ?? "https://api.village.do";
+const VILLAGE_API_URL = process.env.VILLAGE_API_URL ?? "https://api.village.ai";
 const VILLAGE_SECRET_KEY = process.env.VILLAGE_SECRET_KEY;
 
 // Mock user data - In production, this comes from your authentication system

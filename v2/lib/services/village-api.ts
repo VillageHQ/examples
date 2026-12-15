@@ -5,7 +5,7 @@ import createClient, { type Client } from "openapi-fetch";
 import type { paths } from "@/lib/village-api";
 
 const VILLAGE_API_URL =
-  process.env.NEXT_PUBLIC_VILLAGE_API_URL ?? "https://api.village.do";
+  process.env.NEXT_PUBLIC_VILLAGE_API_URL ?? "https://api.village.ai";
 
 // Re-export response types from generated schema
 export type VillageUser = paths["/v2/user/me"]["get"]["responses"]["200"]["content"]["application/json"]["data"];

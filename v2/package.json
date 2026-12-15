@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "generate:village-types": "npx openapi-typescript https://api.village.do/v2/docs/openapi.json -o ./lib/village-api.d.ts"
+    "generate:village-types": "npx openapi-typescript https://api.village.ai/v2/docs/openapi.json -o ./lib/village-api.d.ts"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.90.12",

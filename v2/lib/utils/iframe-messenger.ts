@@ -2,7 +2,7 @@
 // Mirrors the postMessage API from frontend-web
 
 const VILLAGE_APP_URL =
-  process.env.NEXT_PUBLIC_VILLAGE_APP_URL ?? "https://village.do";
+  process.env.NEXT_PUBLIC_VILLAGE_APP_URL ?? "https://village.ai";
 
 // Widget events (from widget to parent)
 export const WidgetEvents = {
