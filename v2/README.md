@@ -33,7 +33,7 @@ The V2 integration enables partners to:
 │ Village Platform                                                             │
 │  ┌─────────────────────┐          ┌─────────────────────────────────────┐  │
 │  │ V2 API              │          │ Widget iframe (/widget/v2)          │  │
-│  │ (api.village.do)    │          │ (village.do/widget/v2)              │  │
+│  │ (api.village.ai)    │          │ (village.ai/widget/v2)              │  │
 │  │                     │          │                                     │  │
 │  │ • POST /v2/auth/tokens        │ • Handles network sync              │  │
 │  │ • GET /v2/user/me   │          │ • Google/LinkedIn integration       │  │
@@ -64,12 +64,12 @@ Create a `.env.local` file:
 
 ```env
 # Server-side only (never expose to client)
-VILLAGE_API_URL=https://api.village.do
+VILLAGE_API_URL=https://api.village.ai
 VILLAGE_SECRET_KEY=sk_your_secret_key_here
 
 # Client-side (public)
-NEXT_PUBLIC_VILLAGE_API_URL=https://api.village.do
-NEXT_PUBLIC_VILLAGE_APP_URL=https://village.do
+NEXT_PUBLIC_VILLAGE_API_URL=https://api.village.ai
+NEXT_PUBLIC_VILLAGE_APP_URL=https://village.ai
 ```
 
 ### 4. Run the development server
@@ -137,7 +137,7 @@ v2/
 
 ```typescript
 // Your backend (never expose secret key to client)
-const response = await fetch("https://api.village.do/v2/auth/tokens", {
+const response = await fetch("https://api.village.ai/v2/auth/tokens", {
   method: "POST",
   headers: {
     "Content-Type": "application/json",
@@ -161,7 +161,7 @@ import createClient from 'openapi-fetch';
 import type { paths } from './village-api';
 
 const client = createClient<paths>({
-  baseUrl: "https://api.village.do",
+  baseUrl: "https://api.village.ai",
   headers: {
     Authorization: `Bearer ${token}`,
   },
@@ -204,7 +204,7 @@ export function VillageWidget() {
 
   return (
     <iframe
-      src={`https://village.do/widget/v2?token=${encodeURIComponent(token)}`}
+      src={`https://village.ai/widget/v2?token=${encodeURIComponent(token)}`}
       style={{ display: isVisible ? "block" : "none" }}
       className="fixed inset-0 z-[2147483647] h-full w-full border-0"
       allow="clipboard-write"
@@ -299,5 +299,5 @@ All responses follow a standardized envelope:
 
 ## Documentation
 
-- [Village Documentation](https://docs.village.do/)
-- [API Reference](https://docs.village.do/api-reference)
+- [Village Documentation](https://docs.village.ai/)
+- [API Reference](https://docs.village.ai/api-reference)

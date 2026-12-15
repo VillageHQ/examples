@@ -150,7 +150,7 @@ export default function PublicSearchDemo() {
                 </div>
                 {searchCount >= 3 && rateLimitRemaining > 0 && (
                   <a
-                    href="https://village.do/signup"
+                    href="https://village.ai/signup"
                     className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-teal-600 hover:bg-teal-700 transition-colors"
                   >
                     Sign up for unlimited searches →
@@ -193,13 +193,13 @@ export default function PublicSearchDemo() {
                 </p>
                 <div className="flex justify-center space-x-4">
                   <a
-                    href="https://village.do/signup"
+                    href="https://village.ai/signup"
                     className="inline-flex items-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-teal-600 bg-white hover:bg-gray-50 transition-colors"
                   >
                     Create Free Account
                   </a>
                   <a
-                    href="https://village.do/demo"
+                    href="https://village.ai/demo"
                     className="inline-flex items-center px-6 py-3 border-2 border-white text-base font-medium rounded-md text-white hover:bg-white hover:text-teal-600 transition-colors"
                   >
                     Watch Demo
@@ -313,7 +313,7 @@ export default function PublicSearchDemo() {
                       You have {rateLimitRemaining} searches remaining this
                       hour.
                       <a
-                        href="https://village.do/signup"
+                        href="https://village.ai/signup"
                         className="ml-1 font-medium underline"
                       >
                         Sign up for unlimited access
@@ -350,7 +350,7 @@ export default function PublicSearchDemo() {
                   will reset soon.
                 </p>
                 <a
-                  href="https://village.do/signup"
+                  href="https://village.ai/signup"
                   className="inline-flex items-center px-4 py-2 border border-transparent text-sm font-medium rounded-md text-white bg-red-600 hover:bg-red-700"
                 >
                   Sign up for unlimited searches

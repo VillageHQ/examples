@@ -53,7 +53,7 @@ function getSession(
   return Promise.resolve({
     user: {
       id: "abc123",
-      email: "example-authorization-test@village.do",
+      email: "example-authorization-test@example.com",
       name: "Example Authorization Test",
     },
   });
