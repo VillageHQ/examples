@@ -34,7 +34,7 @@ The main page (`pages/index.tsx`) includes:
 2. Copy `.env.example` to `.env` and fill in your Village credentials:
    ```
    VILLAGE_SECRET_KEY=your_secret_key
-   NEXT_PUBLIC_VILLAGE_SCRIPT_URL=https://js.village.do
+   NEXT_PUBLIC_VILLAGE_SCRIPT_URL=https://js.village.ai
    NEXT_PUBLIC_VILLAGE_PUBLIC_KEY=your_public_key
    ```
 3. Install dependencies:
@@ -82,7 +82,7 @@ export default function App({ Component, pageProps }: AppProps) {
 
 ### 2. Generate Authorization Token Server-Side
 
-An API route (`pages/api/auth.ts`) handles the generation of the Village authorization token. This route securely handles your `VILLAGE_SECRET_KEY` and calls the Village API (`https://api.village.do/v1/users/authorization`) with the user's unique identifier and email.
+An API route (`pages/api/auth.ts`) handles the generation of the Village authorization token. This route securely handles your `VILLAGE_SECRET_KEY` and calls the Village API (`https://api.village.ai/v1/users/authorization`) with the user's unique identifier and email.
 
 _Note: The `getSession` function in this example uses mock data. In a real application, you would fetch the actual logged-in user's session data._
 
@@ -97,7 +97,7 @@ function getSession(
   return Promise.resolve({
     user: {
       id: "abc123", // Replace with actual user ID
-      email: "example-authorization-test@village.do", // Replace with actual user email
+      email: "example-authorization-test@example.com", // Replace with actual user email
       name: "Example Authorization Test",
     },
   });
@@ -120,7 +120,7 @@ export default async function handler(
 
   try {
     const response = await fetch(
-      "https://api.village.do/v1/users/authorization",
+      "https://api.village.ai/v1/users/authorization",
       {
         method: "POST",
         headers: {
@@ -273,12 +273,12 @@ window.Village.startAutopilot({
 
 ## Documentation Links
 
-- [Village Documentation](https://docs.village.do/)
-- [Embedded UIs](https://docs.village.do/embedded-uis)
-- [Authorization Flow](https://docs.village.do/authorization-flow)
-- [Sync Network](https://docs.village.do/embedded-uis/sync-network)
-- [Search Widget](https://docs.village.do/embedded-uis/search)
+- [Village Documentation](https://docs.village.ai/)
+- [Embedded UIs](https://docs.village.ai/embedded-uis)
+- [Authorization Flow](https://docs.village.ai/authorization-flow)
+- [Sync Network](https://docs.village.ai/embedded-uis/sync-network)
+- [Search Widget](https://docs.village.ai/embedded-uis/search)
 - [Autopilot Widget](https://docs.village.do/embedded-uis/autopilot)
-- [Browse Paths](https://docs.village.do/embedded-uis/browse-paths)
+- [Browse Paths](https://docs.village.ai/embedded-uis/browse-paths)
 
 This flow ensures that only users authenticated by your application can interact with the Village widget under their identity, while showcasing all available Village SDK capabilities.

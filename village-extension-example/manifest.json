@@ -10,7 +10,7 @@
   ],
   "host_permissions": [
     "https://*.linkedin.com/*",
-    "https://api.village.do/*"
+    "https://api.village.ai/*"
   ],
   "content_scripts": [
     {

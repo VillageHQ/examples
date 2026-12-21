@@ -47,7 +47,7 @@ export function UpsellModal({ isOpen, onClose }: UpsellModalProps) {
           <Button
             onClick={() => {
               // In production, this would link to your pricing page
-              window.open("https://village.do/pricing", "_blank");
+              window.open("https://village.ai/pricing", "_blank");
             }}
           >
             View plans
